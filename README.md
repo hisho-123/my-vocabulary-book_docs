@@ -6,6 +6,7 @@ My Vocabulary Book（画面名「私の単語帳」）は、自分の単語帳�
 | --- | --- |
 | [要件定義](docs/requirements.md) | 対象機能、要件 ID、実装との差分と未決事項 |
 | [画面仕様](docs/screens.md) | 画面遷移、カード、作成・削除の操作、エラー表示 |
+| [HTML 画面モック](docs/mockup/index.html) | サンプルの単語帳で画面遷移と作成・学習・削除の操作を確認 |
 | [構成・データ設計](docs/architecture.md) | リポジトリの責務、データモデル、配備の構成 |
 | [バックエンド設計](docs/backend.md) | API、入力制約、認可、データの更新範囲 |
 | [受け入れ基準](docs/acceptance-criteria.md) | 機能ごとの入力・操作・期待結果 |
