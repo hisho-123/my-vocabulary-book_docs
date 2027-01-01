@@ -9,7 +9,7 @@
 | `POST /register` | 不要 | JSON の `userName`、`password` | 利用者を登録し、整数の `userId` と `token` を返す |
 | `POST /login` | 不要 | JSON の `userName`、`password` | 認証後に `userId` と `token` を返す |
 | `GET /home` | 必要 | なし | トークンの有効性を確認する |
-| `GET /book-list` | 必要 | なし | 本人の単語帳の `bookId` と `bookName` の一覧を返す |
+| `GET /book-list` | 必要 | なし | 本人の単語帳の `bookId`、`bookName`、保存されている単語数 `wordCount`（0 以上の整数）の一覧を返す |
 | `GET /book` | 必要 | クエリの整数 `bookId` | 本人の単語帳の `userId`、`bookName`、`words`（各 `wordId`、`word`、`translated`）を返す |
 | `POST /book` | 必要 | JSON の `bookName`、`words`（各 `word`、`translated`）。既存 UI は `userId` も送る | 本人の単語帳と単語を保存する。作成 ID の契約は [GAP-07](requirements.md#実装差分と未決事項) |
 | `DELETE /book-delete` | 必要 | JSON の整数 `bookId` | 所有者自身の単語帳とその配下を削除する |
